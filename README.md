@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![NumPy](https://img.shields.io/badge/NumPy-numerical%20analysis-013243) ![Matplotlib](https://img.shields.io/badge/Matplotlib-interactive%20GUI-orange)
 
-![SmithLab dashboard](docs/dashboard.png)
+![SmithLab dashboard](dashboard.png)
 
 ## What it does
 
